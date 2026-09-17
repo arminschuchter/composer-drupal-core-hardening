@@ -82,6 +82,8 @@ class Config {
       'modules/responsive_image/tests',
       'modules/rest/tests',
       'modules/search/tests',
+      'modules/search/modules/search_help/tests',
+      'modules/search/modules/search_node/tests',
       'modules/serialization/tests',
       'modules/settings_tray/tests',
       'modules/shortcut/tests',
@@ -135,7 +137,9 @@ class Config {
       'recipes/user_picture/tests',
       'tests',
       'themes/claro/tests',
+      'themes/default_admin/tests',
       'themes/olivero/tests',
+      'themes/stable9/tests',
     ],
   ];
 
