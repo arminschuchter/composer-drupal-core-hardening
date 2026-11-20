@@ -140,6 +140,8 @@ class Config {
       'themes/default_admin/tests',
       'themes/olivero/tests',
       'themes/stable9/tests',
+      //https://www.drupal.org/docs/administering-a-drupal-site/security-in-drupal/securing-the-installer-installphp
+      'install.php',
     ],
   ];
 
