@@ -20,6 +20,7 @@ class Config {
    */
   protected static $defaultConfig = [
     'drupal/core' => [
+      'lib/Drupal/Core/Test',
       'modules/announcements_feed/tests',
       'modules/automated_cron/tests',
       'modules/ban/tests',
@@ -135,6 +136,7 @@ class Config {
       'recipes/standard_responsive_images/tests',
       'recipes/tags_taxonomy/tests',
       'recipes/user_picture/tests',
+      'scripts/run-tests.sh',
       'tests',
       'themes/claro/tests',
       'themes/default_admin/tests',
