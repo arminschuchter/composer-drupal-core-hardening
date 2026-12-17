@@ -95,6 +95,7 @@ class Config {
       'modules/taxonomy/tests',
       'modules/telephone/tests',
       'modules/text/tests',
+      'modules/text_with_summary/tests',
       'modules/toolbar/tests',
       'modules/update/tests',
       'modules/user/tests',
